@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14252b">\n<meta name="apple-mobile-web-app-capable" content="yes">\n<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">\n<meta name="apple-mobile-web-app-title" content="Marbella">\n<link rel="apple-touch-icon" href="./icon-192.png"><title>Marbella Hostal Luxury</title>
+<link rel="manifest" href="manifest.json"><style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+:root{--navy:#14252b;--navy2:#203941;--gold:#c5a568;--goldlight:#e9d8b3;--bg:#f5f3ee;--ink:#26343a;--muted:#7b8587;--line:#e8e4db;--green:#397963;--red:#a84f4f;--white:#fffefa;--shadow:0 12px 34px #172a3010}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}.top{height:76px;background:var(--navy);color:#fff;display:flex;align-items:center;gap:13px;padding:0 max(20px,calc((100% - 1120px)/2));box-shadow:0 5px 18px #14252b20}.monogram{height:43px;width:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--goldlight);font:700 25px 'Playfair Display'}.brand{display:flex;flex-direction:column;gap:3px;letter-spacing:4px}.brand b{font:700 20px 'Playfair Display';color:var(--goldlight)}.brand span{font-size:9px;letter-spacing:3px;color:#d6d0c4}.backup{margin-left:auto;border:1px solid #ffffff40;background:#ffffff12;color:white;border-radius:10px;padding:10px 13px}.wrap{max-width:1120px;margin:32px auto;padding:0 20px 60px}.intro{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:24px}.overline{font-size:10px;font-weight:700;letter-spacing:2px;color:#a18753;margin:0 0 7px}.intro h1{font:700 clamp(27px,4vw,38px) 'Playfair Display';margin:0;color:var(--navy)}h2{font:700 22px 'Playfair Display';margin:0;color:var(--navy)}.sub{color:var(--muted);font-size:13px;line-height:1.55;margin:7px 0 0}.date-chip{background:#fff;border:1px solid var(--line);padding:10px 14px;border-radius:30px;color:#697477;font-size:12px}.nav{display:flex;gap:7px;padding:6px;background:#e9e7e0;border-radius:13px;margin-bottom:20px;max-width:470px}.navbtn{border:0;background:transparent;padding:11px 19px;border-radius:9px;color:#687477;font-weight:700;cursor:pointer}.navbtn.selected{background:#fff;color:var(--navy);box-shadow:0 2px 8px #182c3010}.page{display:none}.page.visible{display:block}.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);margin-bottom:18px}.toolbar{display:flex;align-items:end;gap:14px;flex-wrap:wrap}.toolbar label{min-width:180px;flex:1}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}.metrics article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:var(--shadow)}.metrics span{display:block;color:var(--muted);font-size:12px}.metrics strong{display:block;font-size:25px;margin:7px 0;color:var(--navy)}.metrics small{font-size:11px;color:#9aa1a0}.metrics .net{background:var(--navy);border-color:var(--navy)}.metrics .net span,.metrics .net small{color:#d3d8d6}.metrics .net strong{color:var(--goldlight)}.section-title{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:17px}.key{display:flex;gap:12px;color:var(--muted);font-size:11px}.key span{display:flex;align-items:center;gap:5px}.key i{width:8px;height:8px;border-radius:50%;display:inline-block}.free{background:#5c9b7e}.occupied{background:#c77d68}.floor{margin-top:18px}.floor h3{font:700 16px 'Playfair Display';color:#927849;border-bottom:1px solid var(--line);padding-bottom:9px;margin:0 0 12px}.room-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.room{background:#fff;border:1px solid #e5e1d8;border-radius:13px;padding:15px 10px;text-align:left;cursor:pointer;transition:.15s}.room:hover{border-color:var(--gold);transform:translateY(-1px)}.room b{display:block;font-size:16px;color:var(--navy)}.room span{display:block;font-size:11px;margin-top:5px;color:#54866e}.room.is-occupied{background:#fff7f3;border-color:#e7c9bb}.room.is-occupied span{color:#b36b55}.columns{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.columns .card{margin-bottom:0}.stack{display:grid;gap:13px}label{display:grid;gap:7px;font-size:12px;font-weight:700;color:#59666a}input,select{width:100%;border:1px solid #deded7;background:#fff;border-radius:10px;padding:12px 13px;font:500 14px 'DM Sans';color:var(--ink);outline:none}input:focus,select:focus{border-color:var(--gold);box-shadow:0 0 0 3px #c5a56820}.fields2{display:grid;grid-template-columns:1fr 1fr;gap:11px}.btn{border:0;border-radius:10px;padding:13px 16px;font:700 12px 'DM Sans';letter-spacing:.3px;cursor:pointer}.btn.gold{background:linear-gradient(110deg,#c5a568,#e9d8b3);color:#26343a}.btn.navy{background:var(--navy);color:white}.btn.ghost{background:#f3f1eb;color:#59666a;border:1px solid var(--line)}.btn.danger{background:#f8e9e5;color:#9e4b45}.btn.full{width:100%;margin-top:10px}.close-card{background:linear-gradient(145deg,#fffefa,#f4f0e5)}.close-card h2{margin-bottom:8px}.tiny{font-size:11px;color:#9aa09e;margin:13px 0 0}.rows{margin-top:14px}.record{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding:11px 0;font-size:12px}.record small{display:block;color:var(--muted);margin-top:3px}.record strong{white-space:nowrap}.remove{border:0;background:#f8e9e5;color:#a34e48;border-radius:7px;padding:5px 8px}.helper{font-size:13px}.history-item{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding:13px 0}.history-item:last-child{border:0}.history-item b{display:block;font-size:13px}.history-item small{color:var(--muted)}.history-actions{display:flex;gap:7px}.history-actions button{border:1px solid var(--line);background:white;border-radius:8px;padding:8px 10px;color:var(--navy);font-size:11px}.week-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:14px 0}.week-day{border:1px solid var(--line);border-radius:11px;padding:10px;background:#fff}.week-day b{font-size:11px}.week-day strong{display:block;font-size:13px;margin:7px 0;color:var(--navy)}.week-day small{font-size:10px;color:var(--muted)}.week-totals{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.week-totals div{background:#f6f4ee;border-radius:10px;padding:13px}.week-totals span{font-size:11px;color:var(--muted)}.week-totals b{display:block;margin-top:5px;font-size:17px}.modal-head,.dialog-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.x{border:0;background:#f0eee8;border-radius:50%;width:34px;height:34px;font-size:22px;color:#536166;cursor:pointer}dialog{border:1px solid var(--line);border-radius:18px;padding:24px;width:min(560px,calc(100% - 24px));max-height:90vh;overflow:auto;box-shadow:0 24px 80px #101f2580}dialog::backdrop{background:#101d22a6}.dialog-inner{margin:0}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.actions .btn{flex:1}.receipt-dialog{width:min(700px,calc(100% - 20px));background:#f2f0eb}.receipt-paper{width:min(100%,520px);min-height:450px;margin:0 auto 18px;background:white;border:1px solid #e7e2d8;border-radius:7px;padding:25px 28px;box-shadow:0 5px 18px #182b3012;color:#283238}.receipt-brand{text-align:center;border-bottom:2px solid #c5a568;padding-bottom:13px;margin-bottom:13px}.receipt-brand b{font:700 24px 'Playfair Display';letter-spacing:3px;color:#172a30}.receipt-brand span{display:block;font-size:9px;letter-spacing:3px;color:#9a804d;margin-top:3px}.receipt-brand h3{font-size:11px;letter-spacing:1px;margin:12px 0 0}.receipt-meta{display:flex;justify-content:space-between;font-size:10px;color:#657176;margin:10px 0 14px}.receipt-section{font-size:10px;letter-spacing:1px;font-weight:700;color:#9a804d;margin:15px 0 7px}.receipt-table{width:100%;border-collapse:collapse;font-size:10px}.receipt-table th{text-align:left;color:#788184;background:#f5f3ee;padding:7px 5px}.receipt-table td{padding:7px 5px;border-bottom:1px solid #eeeae2}.receipt-table td:last-child,.receipt-table th:last-child{text-align:right}.receipt-total{display:flex;justify-content:space-between;padding:7px 5px;font-size:10px}.receipt-total.final{border-top:1px solid #c5a568;margin-top:5px;padding-top:11px;font-weight:700;font-size:13px}.receipt-sign{display:flex;justify-content:space-between;margin-top:28px;text-align:center;font-size:9px;color:#667176}.receipt-sign span{border-top:1px solid #aeb4b2;width:42%;padding-top:6px}.empty{color:#9aa09e;text-align:center;padding:20px;font-size:13px}
+@media(max-width:720px){.wrap{margin:23px auto;padding:0 13px 40px}.intro{align-items:flex-start;flex-direction:column}.metrics{gap:8px}.metrics article{padding:13px 12px}.metrics strong{font-size:19px}.metrics small{font-size:9px}.columns{grid-template-columns:1fr}.room-grid{grid-template-columns:repeat(2,1fr)}.card{padding:17px}.week-grid{grid-template-columns:repeat(2,1fr)}.week-totals{grid-template-columns:1fr}.toolbar{align-items:stretch}.toolbar label{min-width:100%}.nav{max-width:none}.navbtn{flex:1;padding:11px 7px;font-size:12px}.receipt-paper{padding:20px 16px}.receipt-table{font-size:9px}.brand b{font-size:17px}}
+@media print{body{background:white}.top,.wrap,.no-print{display:none!important}dialog{display:block!important;position:static!important;width:100%!important;max-width:none!important;max-height:none!important;border:0!important;box-shadow:none!important;padding:0!important;background:white!important}.receipt-dialog::backdrop{display:none}.receipt-paper{width:100%;max-width:620px;border:1px solid #ddd;box-shadow:none;margin:0 auto;border-radius:0;break-inside:avoid}.receipt-brand b{color:#172a30!important}.actions{display:none!important}}
+
+/* Boleta administrativa en cuadritos */
+.receipt-paper{width:min(100%,560px);min-height:0;padding:24px 25px;border:1px solid #d9d0bd;border-top:5px solid #b99a5c;border-radius:5px;background:#fff;box-shadow:0 8px 24px #1c303010}
+.receipt-brand{position:relative;border:0;border-bottom:1px solid #c5a568;padding:0 0 14px;margin-bottom:13px}
+.receipt-monogram{width:35px;height:35px;border:1px solid #c5a568;border-radius:50%;display:grid;place-items:center;margin:0 auto 7px;color:#b18e4f;font:700 20px 'Playfair Display'}
+.receipt-brand b{font:700 23px 'Playfair Display';letter-spacing:3px;color:#172a30}
+.receipt-brand span{font-size:9px;letter-spacing:3px;color:#9a804d}
+.receipt-brand h3{font-size:10px;letter-spacing:1.8px;margin:10px 0 0;color:#26343a}
+.receipt-meta{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:12px 0 15px}
+.receipt-cell{border:1px solid #dcd6c9;padding:8px 7px;border-radius:3px;display:grid;gap:4px}
+.receipt-cell small,.net-value small{font-size:8px;letter-spacing:1px;color:#9a804d}
+.receipt-cell b{font-size:10px;color:#283238}
+.receipt-section{font-size:9px;letter-spacing:1.2px;color:#987b45;margin:15px 0 7px}
+.box-table{display:grid;gap:4px}
+.guest-grid{display:grid;grid-template-columns:.55fr 1.4fr .85fr .95fr .8fr;gap:4px}
+.expense-grid{display:grid;grid-template-columns:1.5fr 1fr .8fr;gap:4px}
+.box-head span,.box-row>*{min-width:0;border:1px solid #ded9ce;padding:7px 5px;font-size:8px;overflow-wrap:anywhere}
+.box-head span{background:#f4f1e9;color:#77623b;font-weight:700;letter-spacing:.5px}
+.box-row>*{color:#394448;display:flex;align-items:center}
+.box-row>*:last-child{text-align:right;justify-content:flex-end;font-weight:700}
+.empty-cell{grid-column:1/-1!important;justify-content:center!important;color:#929a98!important}
+.total-box{display:flex;justify-content:space-between;align-items:center;border:1px solid #cfc4ab;background:#faf8f2;margin-top:7px;padding:9px 10px;font-size:9px;letter-spacing:.5px}
+.total-box b{font-size:12px;color:#172a30}
+.net-box{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#172a30;color:#fff;padding:12px;margin-top:12px;border-radius:3px}
+.net-box>div:first-child{display:grid;gap:5px}.net-box small{font-size:8px;letter-spacing:1px;color:#dfc995}.net-box span{font-size:9px;color:#e4e7e4}.net-value{text-align:right;display:grid;gap:4px}.net-value b{font:700 19px 'Playfair Display';color:#e9d8ad}
+.receipt-footer{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #e4dfd4;margin-top:15px;padding-top:9px;font-size:7px;color:#818987}
+.receipt-sign{margin-top:27px}
+.history-actions .delete{color:#a34e48;border-color:#ead2cb}
+@media(max-width:500px){.receipt-paper{padding:17px 12px}.guest-grid{grid-template-columns:.5fr 1.2fr .7fr .8fr .75fr}.box-head span,.box-row>*{font-size:7px;padding:6px 3px}.receipt-meta{gap:4px}.receipt-cell{padding:7px 4px}.receipt-cell b{font-size:9px}}
+@media print{.receipt-paper{break-after:page;page-break-after:always;box-shadow:none;border-radius:0}.receipt-paper:last-child{break-after:auto;page-break-after:auto}}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="monogram">M</div><div class="brand"><b>MARBELLA</b><span>HOSTAL · LUXURY</span></div>
+  <button id="backup" class="backup" title="Descargar respaldo">↓ Respaldo</button>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <div><p class="overline">PANEL DE ADMINISTRACIÓN</p><h1>Control de hospedaje</h1><p class="sub">Habitaciones · Caja diaria · Reportes</p></div>
+    <div class="date-chip" id="today"></div>
+  </section>
+  <nav class="nav">
+    <button class="navbtn selected" data-page="daily">Caja diaria</button>
+    <button class="navbtn" data-page="reports">Reportes</button>
+    <button class="navbtn" data-page="history">Historial</button>
+  </nav>
+
+  <section id="daily" class="page visible">
+    <div class="toolbar card">
+      <label>Fecha de trabajo<input id="workDate" type="date"></label>
+      <label>Turno<select id="shift"><option>Día</option><option>Noche</option><option>Todo el día</option></select></label>
+      <button id="clearDay" class="btn ghost">Ir a hoy</button>
+    </div>
+    <div class="metrics">
+      <article><span>Ingresos</span><strong id="income">S/ 0.00</strong><small>Pagos de huéspedes</small></article>
+      <article><span>Gastos</span><strong id="expenses">S/ 0.00</strong><small>Pagos registrados</small></article>
+      <article class="net"><span>Saldo neto</span><strong id="net">S/ 0.00</strong><small>Ingresos − gastos</small></article>
+    </div>
+    <section class="card">
+      <div class="section-title"><div><p class="overline">ALOJAMIENTO</p><h2>Estado de habitaciones</h2></div><div class="key"><span><i class="free"></i> Libre</span><span><i class="occupied"></i> Ocupada</span></div></div>
+      <div id="rooms"></div>
+    </section>
+    <div class="columns">
+      <section class="card">
+        <div class="section-title"><div><p class="overline">EGRESOS</p><h2>Gastos y pagos</h2></div></div>
+        <form id="expenseForm" class="stack">
+          <label>Concepto<input id="expenseConcept" placeholder="Ej. lavandería, limpieza, compras" required></label>
+          <div class="fields2"><label>Monto (S/)<input id="expenseValue" type="number" min="0.01" step="0.01" placeholder="0.00" required></label><label>Medio<select id="expenseMethod"><option>Efectivo</option><option>Yape</option><option>Plin</option><option>Transferencia</option><option>Tarjeta</option></select></label></div>
+          <button class="btn gold" type="submit">＋ Agregar gasto</button>
+        </form>
+        <div id="expenseRows" class="rows"></div>
+      </section>
+      <section class="card close-card">
+        <p class="overline">CIERRE Y DOCUMENTOS</p><h2>Hoja del día</h2>
+        <p class="sub">Guarda los movimientos de la fecha seleccionada. Después podrás consultar e imprimir cada hoja.</p>
+        <button class="btn navy full" id="saveDay">Guardar hoja del día</button>
+        <button class="btn gold full" id="showReceipt">Ver boleta del día</button>
+        <p class="tiny" id="saveStatus">Los datos se guardan en este dispositivo.</p>
+      </section>
+    </div>
+  </section>
+
+  <section id="reports" class="page">
+    <div class="section-title"><div><p class="overline">CONTROL DE CAJA</p><h2>Resumen semanal</h2></div></div>
+    <section class="card toolbar"><label>Elige cualquier día de la semana<input id="weekDate" type="date"></label><button id="makeWeek" class="btn gold">Generar 7 días</button></section>
+    <div id="weekResult"></div>
+  </section>
+
+  <section id="history" class="page">
+    <div class="section-title"><div><p class="overline">ARCHIVO DIGITAL</p><h2>Hojas guardadas</h2></div></div>
+    <section class="card"><div id="historyRows" class="history"></div></section>
+  </section>
+</main>
+
+<dialog id="roomDialog">
+ <form id="roomForm" method="dialog" class="dialog-inner">
+  <div class="dialog-head"><div><p class="overline">REGISTRO DE HUÉSPED</p><h2 id="roomTitle">Habitación</h2></div><button type="button" class="x" data-close="roomDialog">×</button></div>
+  <p id="roomState" class="sub">Habitación libre</p><input id="roomNumber" type="hidden">
+  <div class="stack">
+   <label>Nombre completo<input id="guestName" required placeholder="Nombre del huésped"></label>
+   <div class="fields2"><label>DNI / documento<input id="guestDni" placeholder="Número de documento"></label><label>Celular<input id="guestPhone" placeholder="Número de celular" inputmode="tel"></label></div>
+   <div class="fields2"><label>Monto (S/)<input id="guestAmount" type="number" min="0.01" step="0.01" required placeholder="0.00"></label><label>Medio de pago<select id="guestMethod"><option>Efectivo</option><option>Yape</option><option>Plin</option><option>Transferencia</option><option>Tarjeta</option></select></label></div>
+   <div class="actions"><button class="btn gold" id="saveGuest" type="submit">Guardar huésped</button><button type="button" class="btn danger" id="releaseRoom">Liberar habitación</button></div>
+  </div>
+ </form>
+</dialog>
+
+<dialog id="receiptDialog" class="receipt-dialog">
+ <div class="dialog-head no-print"><div><p class="overline">DOCUMENTO DIARIO</p><h2>Boleta de caja</h2></div><button class="x" data-close="receiptDialog">×</button></div>
+ <div id="receiptPaper"></div>
+ <div class="actions no-print"><button id="printReceipt" class="btn navy">Imprimir / Guardar PDF</button><button class="btn ghost" data-close="receiptDialog">Cerrar</button></div>
+</dialog>
+<dialog id="weekDialog" class="receipt-dialog">
+ <div class="dialog-head no-print"><div><p class="overline">CIERRE SEMANAL</p><h2>Resumen de la semana</h2></div><button class="x" data-close="weekDialog">×</button></div>
+ <div id="weekPaper"></div>
+ <div class="actions no-print"><button id="printWeek" class="btn navy">Guardar las 7 boletas juntas en PDF</button><button class="btn ghost" data-close="weekDialog">Cerrar</button></div>
+</dialog>
+<script>
+const ROOMS=[201,205,206,207,208,209,301,302,303,304,305,401,402,403,404,405,406,407,408];
+const KEY='marbellaLuxuryRecords_v1';
+let store=loadStore(), currentRoom=null;
+const $=id=>document.getElementById(id);
+const money=n=>'S/ '+Number(n||0).toFixed(2);
+const todayISO=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const fmtDate=s=>s?new Date(s+'T12:00:00').toLocaleDateString('es-PE',{day:'2-digit',month:'2-digit',year:'numeric'}):'';
+function loadStore(){try{return JSON.parse(localStorage.getItem(KEY))||{days:{}}}catch(e){return {days:{}}}}
+function persist(){localStorage.setItem(KEY,JSON.stringify(store))}
+function blankDay(){return {rooms:{},expenses:[],shift:'Día',savedAt:null}}
+function getDay(date=$('workDate').value){if(!store.days[date])store.days[date]=blankDay();return store.days[date]}
+function activeDay(){return getDay()}
+function sums(day){const income=Object.values(day.rooms||{}).reduce((a,r)=>a+Number(r.amount||0),0);const expenses=(day.expenses||[]).reduce((a,e)=>a+Number(e.amount||0),0);return {income,expenses,net:income-expenses}}
+function init(){
+ $('workDate').value=todayISO();$('weekDate').value=todayISO();$('today').textContent=new Date().toLocaleDateString('es-PE',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ document.querySelectorAll('.navbtn').forEach(b=>b.onclick=()=>{document.querySelectorAll('.navbtn').forEach(x=>x.classList.remove('selected'));document.querySelectorAll('.page').forEach(x=>x.classList.remove('visible'));b.classList.add('selected');$(b.dataset.page).classList.add('visible');if(b.dataset.page==='history')renderHistory();if(b.dataset.page==='reports')renderWeek(false)});
+ $('workDate').onchange=renderAll;$('shift').onchange=()=>{activeDay().shift=$('shift').value;persist();renderAll()};
+ $('expenseForm').onsubmit=addExpense;$('saveDay').onclick=saveDay;$('showReceipt').onclick=()=>{renderReceipt();$('receiptDialog').showModal()};
+ $('makeWeek').onclick=()=>renderWeek(true);$('backup').onclick=backup;
+ $('printReceipt').onclick=()=>window.print();$('printWeek').onclick=()=>window.print();
+ $('clearDay').onclick=()=>{$('workDate').value=todayISO();renderAll()};
+ $('releaseRoom').onclick=releaseRoom;
+ document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());
+ $('roomForm').onsubmit=saveGuest;
+renderAll();
+}
+function renderAll(){const d=activeDay();$('shift').value=d.shift||'Día';renderRooms();renderExpenses();renderStats();$('saveStatus').textContent=d.savedAt?'Hoja guardada · '+new Date(d.savedAt).toLocaleString('es-PE'):'Los cambios se guardan en este dispositivo.';persist()}
+function renderStats(){const s=sums(activeDay());$('income').textContent=money(s.income);$('expenses').textContent=money(s.expenses);$('net').textContent=money(s.net)}
+function renderRooms(){const target=$('rooms');target.innerHTML='';[[1,ROOMS.filter(x=>String(x).startsWith('2'))],[2,ROOMS.filter(x=>String(x).startsWith('3'))],[3,ROOMS.filter(x=>String(x).startsWith('4'))]].forEach(([floor,nums])=>{const sec=document.createElement('div');sec.className='floor';sec.innerHTML=`<h3>PISO ${floor}</h3><div class="room-grid"></div>`;const grid=sec.querySelector('.room-grid');nums.forEach(n=>{const r=activeDay().rooms[n],btn=document.createElement('button');btn.className='room'+(r?' is-occupied':'');btn.innerHTML=`<b>HAB ${n}</b><span>${r?'● Ocupada':'● Libre'}</span>`;btn.onclick=()=>openRoom(n);grid.appendChild(btn)});target.appendChild(sec)})}
+function renderExpenses(){const el=$('expenseRows'),arr=activeDay().expenses||[];el.innerHTML=arr.length?'':'<div class="empty">Aún no hay gastos registrados.</div>';arr.forEach((e,i)=>{const row=document.createElement('div');row.className='record';row.innerHTML=`<div><b>${escapeHtml(e.concept)}</b><small>${e.method} · ${e.time||''}</small></div><strong>${money(e.amount)}</strong><button class="remove" title="Eliminar">×</button>`;row.querySelector('button').onclick=()=>{if(confirm('¿Eliminar este gasto?')){arr.splice(i,1);persist();renderAll()}};el.appendChild(row)})}
+function addExpense(ev){ev.preventDefault();const concept=$('expenseConcept').value.trim(),amount=Number($('expenseValue').value);if(!concept||amount<=0)return;activeDay().expenses.push({concept,amount,method:$('expenseMethod').value,time:new Date().toLocaleTimeString('es-PE',{hour:'2-digit',minute:'2-digit'})});$('expenseForm').reset();persist();renderAll()}
+function openRoom(n){currentRoom=n;const r=activeDay().rooms[n];$('roomNumber').value=n;$('roomTitle').textContent='Habitación '+n;$('roomState').textContent=r?'Ocupada · '+r.name:'Habitación libre';$('guestName').value=r?.name||'';$('guestDni').value=r?.dni||'';$('guestPhone').value=r?.phone||'';$('guestAmount').value=r?.amount??'';$('guestMethod').value=r?.method||'Efectivo';$('guestName').required=true;$('roomDialog').showModal()}
+function saveGuest(ev){ev.preventDefault();const n=$('roomNumber').value,name=$('guestName').value.trim(),amount=Number($('guestAmount').value);if(!name||amount<=0){alert('Completa el nombre y un monto válido.');return}activeDay().rooms[n]={name,dni:$('guestDni').value.trim(),phone:$('guestPhone').value.trim(),amount,method:$('guestMethod').value,time:new Date().toLocaleTimeString('es-PE',{hour:'2-digit',minute:'2-digit'})};persist();$('roomDialog').close();renderAll()}
+function releaseRoom(){const n=$('roomNumber').value;if(confirm('¿Liberar la habitación '+n+'? El ingreso registrado de esta hoja se eliminará.')){delete activeDay().rooms[n];persist();$('roomDialog').close();renderAll()}}
+function saveDay(){const d=activeDay();d.shift=$('shift').value;d.savedAt=new Date().toISOString();persist();$('saveStatus').textContent='✓ Hoja guardada correctamente.';renderHistory();alert('Hoja del día guardada. Puedes consultarla en “Historial”.')}
+function receiptHTML(date,day){
+ const s=sums(day),rooms=Object.entries(day.rooms||{}),expenses=day.expenses||[];
+ return `<div class="receipt-paper">
+ <div class="receipt-brand"><div class="receipt-monogram">M</div><b>MARBELLA</b><span>HOSTAL · LUXURY</span><h3>BOLETA DE CONTROL DIARIO</h3></div>
+ <div class="receipt-meta"><div class="receipt-cell"><small>FECHA</small><b>${fmtDate(date)}</b></div><div class="receipt-cell"><small>TURNO</small><b>${escapeHtml(day.shift||'Día')}</b></div><div class="receipt-cell"><small>DOCUMENTO</small><b>CAJA DIARIA</b></div></div>
+ <div class="receipt-section">01 · INGRESOS POR HABITACIÓN</div>
+ <div class="box-table">
+ <div class="box-head guest-grid"><span>HAB.</span><span>HUÉSPED</span><span>DNI</span><span>CELULAR</span><span>MONTO</span></div>
+ ${rooms.length?rooms.map(([n,r])=>`<div class="box-row guest-grid"><b>${n}</b><span>${escapeHtml(r.name)}</span><span>${escapeHtml(r.dni||'—')}</span><span>${escapeHtml(r.phone||'—')}</span><b>${money(r.amount)}</b></div>`).join(''):'<div class="box-row"><span class="empty-cell">No se registraron ingresos este día.</span></div>'}
+ </div>
+ <div class="total-box"><span>TOTAL DE INGRESOS</span><b>${money(s.income)}</b></div>
+ <div class="receipt-section">02 · GASTOS Y PAGOS DEL DÍA</div>
+ <div class="box-table">
+ <div class="box-head expense-grid"><span>CONCEPTO</span><span>MEDIO DE PAGO</span><span>MONTO</span></div>
+ ${expenses.length?expenses.map(e=>`<div class="box-row expense-grid"><span>${escapeHtml(e.concept)}</span><span>${escapeHtml(e.method)}</span><b>${money(e.amount)}</b></div>`).join(''):'<div class="box-row"><span class="empty-cell">No se registraron gastos este día.</span></div>'}
+ </div>
+ <div class="total-box"><span>TOTAL DE GASTOS</span><b>${money(s.expenses)}</b></div>
+ <div class="net-box"><div><small>RESUMEN DEL DÍA</small><span>Ingresos ${money(s.income)} − Gastos ${money(s.expenses)}</span></div><div class="net-value"><small>SALDO NETO</small><b>${money(s.net)}</b></div></div>
+ <div class="receipt-footer"><span>Documento interno de control administrativo</span><span>MARBELLA HOSTAL · LUXURY</span></div>
+ <div class="receipt-sign"><span>RESPONSABLE DE CAJA</span><span>ADMINISTRACIÓN</span></div>
+ </div>`;
+}
+function renderReceipt(){const date=$('workDate').value,day=activeDay();$('receiptPaper').innerHTML=receiptHTML(date,day)}
+function weekDates(date){const d=new Date(date+'T12:00:00'),day=d.getDay(),diff=day===0?-6:1-day;d.setDate(d.getDate()+diff);return Array.from({length:7},(_,i)=>{const x=new Date(d);x.setDate(d.getDate()+i);return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`})}
+function renderWeek(open=true){const dates=weekDates($('weekDate').value||todayISO()),days=dates.map(date=>({date,day:store.days[date]||blankDay()}));const totals=days.reduce((a,x)=>{const s=sums(x.day);a.income+=s.income;a.expenses+=s.expenses;a.net+=s.net;return a},{income:0,expenses:0,net:0});const content=`<div class="receipt-paper"><div class="receipt-brand"><b>MARBELLA</b><span>HOSTAL · LUXURY</span><h3>RESUMEN SEMANAL · 7 DÍAS</h3></div><div class="receipt-meta"><span>Del ${fmtDate(dates[0])}</span><span>Al ${fmtDate(dates[6])}</span></div><table class="receipt-table"><thead><tr><th>Día / fecha</th><th>Ingresos</th><th>Gastos</th><th>Saldo</th></tr></thead><tbody>${days.map(x=>{const s=sums(x.day);return `<tr><td>${new Date(x.date+'T12:00:00').toLocaleDateString('es-PE',{weekday:'short',day:'2-digit',month:'2-digit'})}</td><td>${money(s.income)}</td><td>${money(s.expenses)}</td><td>${money(s.net)}</td></tr>`}).join('')}</tbody></table><div class="receipt-total"><b>Total ingresos de la semana</b><b>${money(totals.income)}</b></div><div class="receipt-total"><b>Total gastos de la semana</b><b>${money(totals.expenses)}</b></div><div class="receipt-total final"><span>SALDO NETO SEMANAL</span><span>${money(totals.net)}</span></div><p style="font-size:9px;color:#788184;text-align:center;margin-top:16px">Incluye los movimientos guardados en este dispositivo para las siete fechas.</p><div class="receipt-sign"><span>Firma de recepción</span><span>Administración</span></div></div>`;const bundle=content+days.map(x=>receiptHTML(x.date,x.day)).join('');$('weekResult').innerHTML=`<div class="card"><div class="week-grid">${days.map(x=>{const s=sums(x.day);return `<div class="week-day"><b>${new Date(x.date+'T12:00:00').toLocaleDateString('es-PE',{weekday:'short',day:'2-digit'})}</b><strong>${money(s.net)}</strong><small>Ing. ${money(s.income)}<br>Gast. ${money(s.expenses)}</small></div>`}).join('')}</div><div class="week-totals"><div><span>Ingresos</span><b>${money(totals.income)}</b></div><div><span>Gastos</span><b>${money(totals.expenses)}</b></div><div><span>Saldo neto</span><b>${money(totals.net)}</b></div></div><button id="openWeek" class="btn navy full">Ver hoja semanal imprimible</button></div>`;$('openWeek').onclick=()=>{$('weekPaper').innerHTML=bundle;$('weekDialog').showModal()};if(open){$('weekPaper').innerHTML=bundle;$('weekDialog').showModal()}}
+function renderHistory(){const el=$('historyRows'),items=Object.entries(store.days).filter(([d,v])=>v.savedAt).sort((a,b)=>b[0].localeCompare(a[0]));el.innerHTML=items.length?'':'<div class="empty">Todavía no has guardado hojas diarias.</div>';items.forEach(([date,day])=>{const s=sums(day),row=document.createElement('div');row.className='history-item';row.innerHTML=`<div><b>${fmtDate(date)} · Turno ${escapeHtml(day.shift||'Día')}</b><small>Ingresos ${money(s.income)} · Gastos ${money(s.expenses)} · Saldo ${money(s.net)}</small></div><div class="history-actions"><button class="view">Ver boleta</button><button class="edit">Editar día</button><button class="delete">Borrar</button></div>`;row.querySelector('.view').onclick=()=>{$('workDate').value=date;renderAll();renderReceipt();$('receiptDialog').showModal()};row.querySelector('.edit').onclick=()=>{$('workDate').value=date;document.querySelector('[data-page="daily"]').click();renderAll()};
+ row.querySelector('.delete').onclick=()=>{if(confirm('¿Eliminar definitivamente la boleta y los movimientos de '+fmtDate(date)+'? Esta acción no se puede deshacer.')){delete store.days[date];persist();renderHistory();if($('workDate').value===date)renderAll()}};
+ el.appendChild(row)})}
+function backup(){const blob=new Blob([JSON.stringify(store,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='respaldo-marbella-'+todayISO()+'.json';a.click();URL.revokeObjectURL(a.href)}
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+init();
+
+</script>
+<script>
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(err => console.warn('No se pudo activar el modo sin conexión:', err)));
+}
+</script>
+</body></html>

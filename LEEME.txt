@@ -1,0 +1,22 @@
+MARBELLA HOSTAL LUXURY — SISTEMA DE CONTROL
+Habitaciones: 201, 205-209; 301-305; 401-408.
+Incluye control diario, ingresos por habitación, gastos, saldo neto, boletas con datos en cuadritos, historial editable y opción de borrar una fecha específica, y resumen semanal.
+Cada fecha es independiente: al editar miércoles se trabaja sobre miércoles, no se crea una hoja al final.
+Los datos se guardan localmente en el navegador de este dispositivo. Descarga respaldos desde el botón Respaldo. Para sincronizar varios equipos hace falta una base de datos en la nube.
+Para imprimir/guardar PDF: botón de impresión del sistema y seleccionar Guardar como PDF.
+Para instalar PWA se requiere alojar el sitio en HTTPS.
+
+
+IMPORTANTE – APERTURA EN ANDROID
+1. Extrae el ZIP completo en una carpeta del celular.
+2. Abre el archivo index.html desde esa carpeta (no desde la vista previa del ZIP).
+3. Esta versión incluye CSS y JavaScript dentro de index.html para que no se pierda el diseño si Android no carga archivos separados.
+4. Se corrigió el error que detenía JavaScript al intentar conectar botones de cierre que no existían. Las habitaciones se dibujan al iniciar.
+5. Conserva la versión anterior y descarga un respaldo antes de reemplazarla. Los registros locales de la versión anterior no se migran automáticamente.
+
+\nPREPARADA PARA INSTALAR COMO APLICACIÓN (PWA)
+- Incluye manifest.json, iconos de 192 y 512 px y service-worker.js.
+- Para que Chrome muestre Instalar aplicación, primero debe publicarse en un sitio HTTPS (por ejemplo, GitHub Pages).
+- Después de abrir el enlace publicado en Chrome Android: menú ⋮ > Instalar aplicación (o Añadir a pantalla de inicio).
+- La app puede abrir su interfaz sin conexión después de haber sido cargada e instalada. Los registros siguen guardándose en este dispositivo; no hay sincronización entre celulares.
+- No abras index.html desde el ZIP para instalar: el registro del service worker requiere HTTPS o localhost.
